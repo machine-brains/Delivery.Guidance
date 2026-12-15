@@ -50,7 +50,7 @@ The current frontend implementation contains examples of these distinctions:
 - `SurfacePresenterBase` represents shared Presenter behaviour;
 - `SurfacePlayerBase` represents shared Player behaviour;
 - `FormRendererComponent` represents a Renderer that wraps a form engine; and
-- `GenericCoordinatorComponent` hosts Presenter and Player surfaces while using a Broker for capability calls.
+- `ViewFlowCoordinatorComponent` hosts Presenter and Player surfaces while using a Broker for capability calls.
 
 These names are implementation bindings, not universal architecture. The durable idea is the separation of movement, framing, single-capability interaction, representation and boundary calls.
 

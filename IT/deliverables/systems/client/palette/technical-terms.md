@@ -52,7 +52,7 @@ The BASE frontend already contains these distinctions in code:
 - `SurfacePresenterBase` represents shared Presenter behaviour;
 - `SurfacePlayerBase` represents shared Player behaviour;
 - `FormRendererComponent` represents a Renderer that wraps a form engine; and
-- `GenericCoordinatorComponent` hosts Presenter and Player surfaces while using a Broker for capability calls.
+- `ViewFlowCoordinatorComponent` hosts Presenter and Player surfaces while using a Broker for capability calls.
 
 The precise names are implementation bindings. The durable idea is the separation of movement, framing, single-capability interaction, representation and boundary calls.
 

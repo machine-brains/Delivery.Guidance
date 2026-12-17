@@ -14,6 +14,8 @@ Startup is the building stage before the building opens. The host finds the part
 
 In technical language, this deliberate assembly is called the startup lifecycle. The term adds precision. The important idea is that configuration, settings, schema, storage, mapping, caching, security and application capabilities must become available in a known order.
 
+"As early as their dependencies permit" is about design and ordering: put contracts and shared abstractions as high in the hierarchy as they can go, so more code can reuse them. It does not mean load or run everything early. In a browser application every visitor pays for whatever is loaded at start, and a library imported by a hoisted base class, barrel or shared module is paid by every descendant and importer. Keep libraries in the leaf that uses them, assemble only what the first screen needs, and load the rest on first use. Read [Performance](../development/performance.md) before adding a start-up routine, library or registration to a browser application.
+
 Each role contributes a different view:
 
 - developers make participants implementable and testable;

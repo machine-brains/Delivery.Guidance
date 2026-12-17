@@ -26,6 +26,7 @@ match the work.
 | Any UI that lets a person choose from a list (forms, inspectors, designers, settings) | [Selection controls](./selection-controls.md), [Accessibility and frontend security](./accessibility.md) | Is there a registered data source, and does a panel picker present it with title, icon and description instead of a drop-down? |
 | Any client or presentation code that retrieves, shows, chooses, creates, changes or deletes data | [Named data access](./named-data-access.md), [Selection controls](./selection-controls.md) | Does every read and save go by a registered key through the one broker, with no address, component or second registry involved? |
 | Security, personal or classified data | [Data protection](../foundations/data-protection.md), [Design - Security](./design-security.md) | Who may see, change, retain, disclose or recover this information? |
+| Adding a library, widget, route, page or start-up routine to a browser application | [Performance](./performance.md), [Dependencies](./dependencies.md), [Startup and discovery](../foundations/startup.md) | What does this add to the first-load path, and can it load on first use instead? |
 | Dependency, operation or delivery change | [Dependencies](./dependencies.md), [Operations](./operations.md), [Performance](./performance.md) | What new lifecycle, capacity, support and recovery obligation is introduced? |
 
 ## Before Editing

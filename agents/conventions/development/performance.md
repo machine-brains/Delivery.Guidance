@@ -25,4 +25,16 @@ Before optimising, record the representative workload, data size, concurrency, t
 - Treat memory pressure, garbage collection, connection pools and queue growth as performance behaviour.
 - Re-measure after changing runtime, libraries, persistence, deployment or concurrency settings.
 
+## First load of browser applications
+
+The first load is a requirement, not polish: a visitor waits for everything on the first-load path before they can act, and each reasonable addition makes it a little slower until the product is unusable. Set a first-load budget when the application is created (time to ready for input, bytes before ready, calls before ready, sequential round trips), measure it on a cold cache and a realistic network, and treat a regression as a defect.
+
+- Put on the first-load path only what the first screen proves it needs. Load a heavy library or a rarely used feature when it is first rendered or first used (a route, a deferred view or a dynamic import), not when the application starts.
+- Keep dependency direction honest: a container must not statically import the engine of a view it shows only sometimes.
+- Hoist contracts and pure logic into base classes freely, but keep libraries out of base classes, barrel files (`index.ts`) and shared modules. Everything that inherits from or imports them pays for the library; put it in the leaf implementation that uses it.
+- Prefer one pre-assembled startup request to many small ones, and run independent requests in parallel. Do not build a staircase of calls that wait on each other without a real data dependency.
+- Do not run a start-up routine to register something that can be registered by key and loaded on first use.
+- Do not make the first screen wait on a third-party host.
+- Guard the budget with an automated check so new work cannot add it back unnoticed.
+
 Report both the improvement and the remaining bottleneck.

@@ -90,7 +90,7 @@ For any published HTTP, event, RPC or other consumer-facing contract, read and f
 
 - [API lifecycle](./capabilities/api-lifecycle.md)
 
-For any production performance, capacity, scaling or resource-efficiency work, read and follow:
+For any production performance, capacity, scaling, first-load or resource-efficiency work, or any library, route, widget or start-up routine added to a browser application, read and follow:
 
 - [Performance](./development/performance.md)
 
